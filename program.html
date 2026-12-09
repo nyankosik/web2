@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sinocool: китайский язык, фотографии Китая и образовательная программа «Востоковедение» НИУ ВШЭ в Санкт-Петербурге.">
+    <title>Я и моя образовательная программа | Sinocool</title>
+    <link rel="stylesheet" href="./vendor/bootstrap/bootstrap.min.css?v=2">
+    <link rel="stylesheet" href="./css/style.css?v=2">
+    <script src="./js/program.js?v=2" defer></script>
+</head>
+<body>
+<a class="visually-hidden-focusable skip-link" href="#main">Перейти к содержанию</a>
+<div class="container site-container" id="top_of_page">
+    <header class="card site-header">
+        <div class="card-body">
+            <p class="h5 mb-1">Sinocool: китайский язык</p>
+            <p class="mb-0 text-body-secondary">Язык, культура и новые возможности</p>
+        </div>
+    </header>
+    <div class="card site-shell">
+        <nav class="card-body pb-0" aria-label="Основная навигация">
+            <ul class="nav nav-tabs flex-column flex-sm-row">
+                <li class="nav-item"><a class="nav-link" href="./index.html">Первая страница</a></li>
+                <li class="nav-item"><a class="nav-link" href="./form.html">Форма</a></li>
+                <li class="nav-item"><a class="nav-link" href="./photos.html">Фото</a></li>
+                <li class="nav-item"><a class="nav-link active" aria-current="page" href="./program.html">Я и моя образовательная программа</a></li>
+            </ul>
+        </nav>
+        <main class="card-body main-content" id="main">
+            <!-- Название и описание программы тоже считываются из JSON. -->
+            <p id="program-status" role="status">Загружаем информацию о программе…</p>
+            <div id="program-content" hidden>
+                <h1 class="h5 text-center mb-3" id="program-title"></h1>
+                <p id="program-description"></p>
+                <section class="mb-4" aria-labelledby="about-program">
+                    <h2 class="h6" id="about-program">О программе</h2>
+                    <p id="program-details"></p>
+                    <a id="program-url" target="_blank" rel="noopener noreferrer">Ссылка на программу</a>
+                </section>
+                <section aria-labelledby="people-heading">
+                    <h2 class="h6" id="people-heading">Основные участники программы</h2>
+                    <div class="bg-light p-2">
+                        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3" id="people-list"></div>
+                    </div>
+                </section>
+                <p class="mt-4"><a href="#top_of_page">К началу страницы</a></p>
+            </div>
+            <noscript><p class="alert alert-warning">Для загрузки информации о программе включите JavaScript в браузере.</p></noscript>
+        </main>
+        <footer class="card-footer site-footer">
+            <p class="mb-0">Ягубкова Анастасия контрольная работа 2</p>
+        </footer>
+    </div>
+</div>
+</body>
+</html>
